@@ -11,9 +11,9 @@ Tags: contact form, email form, inquiry form
 
 Requires at least: 4.7.3
 
-Tested up to: 7.1.5
+Tested up to: 7.2
 
-Stable tag: 1.8.6
+Stable tag: 1.8.7
 
 Requires PHP: 8.0
 
@@ -62,5 +62,17 @@ https://www.Rainbow-Link.com/catalogue.htm?&item_no=RLF16#faq
 https://www.Rainbow-Link.com/catalogue.htm?&item_no=RLF16#inquiry
 
 【Latest Update】
+=1.8.7=
+Dec 11, 2026: Upgrade: template (header_apcf.php)
+
 =1.8.6=
 Nov 26, 2026: We set the URL of the FAQ in the admin menu by language. Currently, the FAQ supports two languages, English and Japanese.
+
+=1.8.5=
+Nov 20, 2026: Resurrected: Admin-Menus (Settings, FAQ)
+
+=1.8.4=
+Nov 1, 2026: We ended the sale of paid add-ons for this plugin on October 24th. Along with that, we removed the settings for paid add-ons from the core file (allpost-contactform-core.php) today.
+
+=1.8.3=
+Sep 15, 2026: A change in WordPress 7.1 caused a PHP fatal error in this plugin. We did not notice this issue until Sep 14, 2026, but fixed it with assistance from ChatGPT-5.6 Sol. We also fixed several other bugs, including a display issue in the cookie-related section and missing template sample files in the assets directory.
